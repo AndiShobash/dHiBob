@@ -1,5 +1,5 @@
 "use client";
-import React, { useState, useRef } from "react";
+import React, { use, useState, useRef } from "react";
 import { useSearchParams } from "next/navigation";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -819,7 +819,8 @@ function ManagerPicker({ label, currentManagerId, currentManagerName, onSave }: 
   );
 }
 
-export default function EmployeeProfilePage({ params }: { params: { id: string } }) {
+export default function EmployeeProfilePage({ params: paramsPromise }: { params: Promise<{ id: string }> }) {
+  const params = use(paramsPromise);
   const searchParams = useSearchParams();
   const { data: session } = useSession();
   const role = session?.user.role;
