@@ -82,5 +82,9 @@
     "prisma": "^5.7.1",
     "tsx": "^4.7.0",
     "vitest": "^1.1.1"
+  },
+  "overrides": {
+    "fast-xml-builder": ">=1.1.7",
+    "axios": ">=1.15.2"
   }
 }
