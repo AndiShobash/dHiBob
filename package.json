@@ -71,7 +71,8 @@
     "zustand": "^4.4.7"
   },
   "overrides": {
-    "fast-xml-builder": "1.1.7"
+    "fast-xml-builder": "1.1.7",
+    "lodash": ">=4.18.0"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.1.5",
