@@ -82,5 +82,10 @@
     "prisma": "^5.7.1",
     "tsx": "^4.7.0",
     "vitest": "^1.1.1"
+  },
+  "overrides": {
+    "axios": "1.16.0",
+    "lodash": "4.18.0",
+    "fast-xml-builder": "1.1.7"
   }
 }
