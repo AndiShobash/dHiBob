@@ -70,6 +70,11 @@
     "zod": "^3.22.4",
     "zustand": "^4.4.7"
   },
+  "overrides": {
+    "axios": "1.16.0",
+    "fast-xml-builder": "1.1.7",
+    "lodash": "4.18.0"
+  },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.1.5",
     "@testing-library/react": "^14.1.2",
